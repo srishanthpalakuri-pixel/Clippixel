@@ -1,0 +1,6 @@
+{
+  "name": "Cutframe",
+  "description": "Turn long-format YouTube videos into vertical 9:16 Shorts with AI clip discovery, subject tracking, and animated automatic captions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
